@@ -13,6 +13,7 @@
 | [0169-majority-element](https://github.com/araikwar745/LEETCODE/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/araikwar745/LEETCODE/tree/main/0189-rotate-array/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/araikwar745/LEETCODE/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0268-missing-number](https://github.com/araikwar745/LEETCODE/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/araikwar745/LEETCODE/tree/main/0283-move-zeroes/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/araikwar745/LEETCODE/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0852-peak-index-in-a-mountain-array](https://github.com/araikwar745/LEETCODE/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
@@ -20,6 +21,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/araikwar745/LEETCODE/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/araikwar745/LEETCODE/tree/main/0268-missing-number/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -35,10 +37,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/araikwar745/LEETCODE/tree/main/0169-majority-element/) | Easy |
+| [0268-missing-number](https://github.com/araikwar745/LEETCODE/tree/main/0268-missing-number/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/araikwar745/LEETCODE/tree/main/0169-majority-element/) | Easy |
+| [0268-missing-number](https://github.com/araikwar745/LEETCODE/tree/main/0268-missing-number/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -66,6 +70,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/araikwar745/LEETCODE/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
+| [0268-missing-number](https://github.com/araikwar745/LEETCODE/tree/main/0268-missing-number/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/araikwar745/LEETCODE/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0852-peak-index-in-a-mountain-array](https://github.com/araikwar745/LEETCODE/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 ## Ternary Search
@@ -76,6 +81,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/araikwar745/LEETCODE/tree/main/0189-rotate-array/) | Medium |
+| [0268-missing-number](https://github.com/araikwar745/LEETCODE/tree/main/0268-missing-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/araikwar745/LEETCODE/tree/main/0509-fibonacci-number/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
