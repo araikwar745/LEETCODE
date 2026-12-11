@@ -10,6 +10,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/araikwar745/LEETCODE/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0053-maximum-subarray](https://github.com/araikwar745/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/araikwar745/LEETCODE/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0128-longest-consecutive-sequence](https://github.com/araikwar745/LEETCODE/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0136-single-number](https://github.com/araikwar745/LEETCODE/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/araikwar745/LEETCODE/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/araikwar745/LEETCODE/tree/main/0189-rotate-array/) | Medium |
@@ -40,6 +41,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/araikwar745/LEETCODE/tree/main/0001-two-sum/) | Easy |
+| [0128-longest-consecutive-sequence](https://github.com/araikwar745/LEETCODE/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0169-majority-element](https://github.com/araikwar745/LEETCODE/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/araikwar745/LEETCODE/tree/main/0268-missing-number/) | Easy |
 ## Sorting
@@ -100,4 +102,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/araikwar745/LEETCODE/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/araikwar745/LEETCODE/tree/main/0128-longest-consecutive-sequence/) | Medium |
 <!---LeetCode Topics End-->
