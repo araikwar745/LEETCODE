@@ -10,6 +10,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/araikwar745/LEETCODE/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0048-rotate-image](https://github.com/araikwar745/LEETCODE/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/araikwar745/LEETCODE/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/araikwar745/LEETCODE/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/araikwar745/LEETCODE/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/araikwar745/LEETCODE/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/araikwar745/LEETCODE/tree/main/0128-longest-consecutive-sequence/) | Medium |
@@ -105,6 +106,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0054-spiral-matrix](https://github.com/araikwar745/LEETCODE/tree/main/0054-spiral-matrix/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/araikwar745/LEETCODE/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -114,5 +116,6 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/araikwar745/LEETCODE/tree/main/0048-rotate-image/) | Medium |
+| [0054-spiral-matrix](https://github.com/araikwar745/LEETCODE/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/araikwar745/LEETCODE/tree/main/0073-set-matrix-zeroes/) | Medium |
 <!---LeetCode Topics End-->
