@@ -1,29 +1,33 @@
 class Solution:
-    def upb(self,nums,target):
-        ub=len(nums)
+    def f2(self,nums,target):
+        e=-1
         l,h=0,len(nums)-1
         while l<=h:
             m=l+(h-l)//2
-            if nums[m]>target:
-                ub=m
+            if nums[m]==target:
+                e=m
+                l=m+1
+            elif nums[m]>target:
                 h=m-1
             else:
                 l=m+1
-        return ub
-    def lowb(self,nums,target):
-        lb=len(nums)
+        return e
+    def f1(self,nums,target):
+        s=-1
         l,h=0,len(nums)-1
         while l<=h:
             m=l+(h-l)//2
-            if nums[m]>=target:
-                lb=m
+            if nums[m]==target:
+                s=m
                 h=m-1
-            else:
+            elif nums[m]<target:
                 l=m+1
-        return lb
+            else:
+                h=m-1
+        return s
     def searchRange(self, nums: list[int], target: int) -> list[int]:
-        s=self.lowb(nums,target)
-        e=self.upb(nums,target)
-        if s==len(nums) or nums[s]!=target:
+        if not nums:
             return [-1,-1]
-        return [s,e-1]
+        ff=self.f1(nums,target)
+        ll=self.f2(nums,target)
+        return [ff,ll]
