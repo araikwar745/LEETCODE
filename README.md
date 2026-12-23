@@ -36,6 +36,7 @@
 | ------- | ------- |
 | [0136-single-number](https://github.com/araikwar745/LEETCODE/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/araikwar745/LEETCODE/tree/main/0268-missing-number/) | Easy |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/araikwar745/LEETCODE/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
