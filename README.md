@@ -47,6 +47,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/araikwar745/LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
 | [0053-maximum-subarray](https://github.com/araikwar745/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/araikwar745/LEETCODE/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0509-fibonacci-number](https://github.com/araikwar745/LEETCODE/tree/main/0509-fibonacci-number/) | Easy |
@@ -161,5 +162,14 @@
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/araikwar745/LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
 | [0078-subsets](https://github.com/araikwar745/LEETCODE/tree/main/0078-subsets/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0022-generate-parentheses](https://github.com/araikwar745/LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0022-generate-parentheses](https://github.com/araikwar745/LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
 <!---LeetCode Topics End-->
