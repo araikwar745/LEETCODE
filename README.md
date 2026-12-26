@@ -25,6 +25,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/araikwar745/LEETCODE/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0169-majority-element](https://github.com/araikwar745/LEETCODE/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/araikwar745/LEETCODE/tree/main/0189-rotate-array/) | Medium |
+| [0216-combination-sum-iii](https://github.com/araikwar745/LEETCODE/tree/main/0216-combination-sum-iii/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/araikwar745/LEETCODE/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0268-missing-number](https://github.com/araikwar745/LEETCODE/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/araikwar745/LEETCODE/tree/main/0283-move-zeroes/) | Easy |
@@ -166,6 +167,7 @@
 | [0022-generate-parentheses](https://github.com/araikwar745/LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/araikwar745/LEETCODE/tree/main/0039-combination-sum/) | Medium |
 | [0078-subsets](https://github.com/araikwar745/LEETCODE/tree/main/0078-subsets/) | Medium |
+| [0216-combination-sum-iii](https://github.com/araikwar745/LEETCODE/tree/main/0216-combination-sum-iii/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
