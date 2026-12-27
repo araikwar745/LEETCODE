@@ -14,6 +14,7 @@
 | [0035-search-insert-position](https://github.com/araikwar745/LEETCODE/tree/main/0035-search-insert-position/) | Easy |
 | [0039-combination-sum](https://github.com/araikwar745/LEETCODE/tree/main/0039-combination-sum/) | Medium |
 | [0048-rotate-image](https://github.com/araikwar745/LEETCODE/tree/main/0048-rotate-image/) | Medium |
+| [0051-n-queens](https://github.com/araikwar745/LEETCODE/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/araikwar745/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/araikwar745/LEETCODE/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/araikwar745/LEETCODE/tree/main/0073-set-matrix-zeroes/) | Medium |
@@ -168,6 +169,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/araikwar745/LEETCODE/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/araikwar745/LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/araikwar745/LEETCODE/tree/main/0039-combination-sum/) | Medium |
+| [0051-n-queens](https://github.com/araikwar745/LEETCODE/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/araikwar745/LEETCODE/tree/main/0078-subsets/) | Medium |
 | [0216-combination-sum-iii](https://github.com/araikwar745/LEETCODE/tree/main/0216-combination-sum-iii/) | Medium |
 ## String
@@ -179,4 +181,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/araikwar745/LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
+## Algorithm X
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/araikwar745/LEETCODE/tree/main/0051-n-queens/) | Hard |
 <!---LeetCode Topics End-->
