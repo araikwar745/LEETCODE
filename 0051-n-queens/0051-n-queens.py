@@ -10,10 +10,11 @@ class Solution:
                 ld[row+col]=1
                 ud[n-1+col-row]=1
                 self.f(n,ans,board,lr,ud,ld,col+1)
+                board[row]=board[row][:col]+"."+board[row][col+1:]
                 lr[row]=0
                 ld[row+col]=0
                 ud[n-1+col-row]=0
-                board[row]=board[row][:col]+"."+board[row][col+1:]
+                
     def solveNQueens(self, n: int) -> list[list[str]]:
         ans=[]
         board=["."*n for _ in range(n)]
