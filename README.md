@@ -185,4 +185,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/araikwar745/LEETCODE/tree/main/0051-n-queens/) | Hard |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/araikwar745/LEETCODE/tree/main/0225-implement-stack-using-queues/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/araikwar745/LEETCODE/tree/main/0225-implement-stack-using-queues/) | Easy |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/araikwar745/LEETCODE/tree/main/0225-implement-stack-using-queues/) | Easy |
 <!---LeetCode Topics End-->
