@@ -176,10 +176,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/araikwar745/LEETCODE/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0020-valid-parentheses](https://github.com/araikwar745/LEETCODE/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/araikwar745/LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/araikwar745/LEETCODE/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/araikwar745/LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
 ## Algorithm X
 | Problem Name | Difficulty |
@@ -188,6 +190,7 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/araikwar745/LEETCODE/tree/main/0020-valid-parentheses/) | Easy |
 | [0225-implement-stack-using-queues](https://github.com/araikwar745/LEETCODE/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/araikwar745/LEETCODE/tree/main/0232-implement-queue-using-stacks/) | Easy |
 ## Design
