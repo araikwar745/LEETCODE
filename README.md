@@ -38,6 +38,7 @@
 | [0852-peak-index-in-a-mountain-array](https://github.com/araikwar745/LEETCODE/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/araikwar745/LEETCODE/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/araikwar745/LEETCODE/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/araikwar745/LEETCODE/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/araikwar745/LEETCODE/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -109,6 +110,7 @@
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/araikwar745/LEETCODE/tree/main/0238-product-of-array-except-self/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/araikwar745/LEETCODE/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/araikwar745/LEETCODE/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -227,4 +229,5 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/araikwar745/LEETCODE/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/araikwar745/LEETCODE/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/araikwar745/LEETCODE/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/araikwar745/LEETCODE/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 <!---LeetCode Topics End-->
